@@ -1,0 +1,234 @@
+{
+  "run": {
+    "runId": "run_2026_02_22_001",
+    "generatedAt": "2026-02-22T19:42:10-05:00",
+    "source": {
+      "app": "ShopBridge",
+      "env": "prod",
+      "version": "4.18.2"
+    }
+  },
+  "org": {
+    "orgId": "org_913",
+    "name": "Shadow & Lux",
+    "defaultCurrency": "USD",
+    "timeZone": "America/New_York"
+  },
+  "customers": [
+    {
+      "customerId": "cus_1001",
+      "profile": {
+        "name": { "first": "Avery", "last": "Reed" },
+        "emails": ["avery.reed@example.com", "avery+vip@example.com"],
+        "phone": "+1-202-555-0144",
+        "tags": ["vip", "newsletter"]
+      },
+      "addresses": [
+        {
+          "addressId": "addr_1",
+          "type": "shipping",
+          "line1": "14 Spruce St",
+          "city": "Brooklyn",
+          "region": "NY",
+          "postal": "11211",
+          "country": "US"
+        },
+        {
+          "addressId": "addr_2",
+          "type": "billing",
+          "line1": "14 Spruce St",
+          "city": "Brooklyn",
+          "region": "NY",
+          "postal": "11211",
+          "country": "US"
+        }
+      ],
+      "orders": [
+        {
+          "orderId": "ord_501",
+          "placedAt": "2026-02-14T10:02:11-05:00",
+          "status": "fulfilled",
+          "channel": "instagram",
+          "currency": "USD",
+          "lineItems": [
+            {
+              "sku": "NECK-QUARTZ-RAW-14K-18",
+              "title": "Raw Clear Quartz Necklace",
+              "quantity": 1,
+              "unitPrice": 18900,
+              "discounts": [
+                { "code": "VLT10", "amount": 1890, "type": "percent" }
+              ],
+              "meta": { "collection": "Origins", "stone": "clear_quartz" }
+            },
+            {
+              "sku": "CHAIN-14K-BOX-18",
+              "title": "14k Gold Box Chain (18\")",
+              "quantity": 1,
+              "unitPrice": 7900,
+              "discounts": [],
+              "meta": { "material": "14k_gold" }
+            }
+          ],
+          "shipping": {
+            "addressRef": "addr_1",
+            "method": "USPS Ground",
+            "cost": 600,
+            "tracking": {
+              "carrier": "USPS",
+              "trackingNumber": "9400111899560000000000",
+              "events": [
+                { "ts": "2026-02-15T08:10:00-05:00", "status": "label_created", "location": "Brooklyn, NY" },
+                { "ts": "2026-02-16T14:31:00-05:00", "status": "in_transit", "location": "Jersey City, NJ" },
+                { "ts": "2026-02-18T12:07:00-05:00", "status": "delivered", "location": "Brooklyn, NY" }
+              ]
+            }
+          },
+          "payments": [
+            {
+              "provider": "stripe",
+              "paymentId": "pay_aaa",
+              "capturedAt": "2026-02-14T10:03:01-05:00",
+              "amount": 26510,
+              "fees": { "processorFee": 820, "platformFee": 120 },
+              "method": { "type": "card", "brand": "visa", "last4": "4242" }
+            }
+          ],
+          "support": {
+            "tickets": [
+              {
+                "ticketId": "t_9001",
+                "createdAt": "2026-02-17T09:15:00-05:00",
+                "category": "shipping",
+                "priority": "normal",
+                "messages": [
+                  { "by": "customer", "ts": "2026-02-17T09:15:00-05:00", "body": "Any update on delivery?" },
+                  { "by": "agent", "ts": "2026-02-17T09:55:00-05:00", "body": "It’s in transit, expected tomorrow." }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "orderId": "ord_502",
+          "placedAt": "2026-02-20T21:20:35-05:00",
+          "status": "processing",
+          "channel": "website",
+          "currency": "USD",
+          "lineItems": [
+            {
+              "sku": "NECK-LABRADORITE-RAW-14K-18",
+              "title": "Raw Labradorite Necklace",
+              "quantity": 1,
+              "unitPrice": 21900,
+              "discounts": [],
+              "meta": { "collection": "Origins", "stone": "labradorite" }
+            }
+          ],
+          "shipping": {
+            "addressRef": "addr_1",
+            "method": "USPS Priority",
+            "cost": 1200,
+            "tracking": null
+          },
+          "payments": [
+            {
+              "provider": "stripe",
+              "paymentId": "pay_bbb",
+              "capturedAt": "2026-02-20T21:21:10-05:00",
+              "amount": 23100,
+              "fees": { "processorFee": 700, "platformFee": 120 },
+              "method": { "type": "card", "brand": "amex", "last4": "3005" }
+            }
+          ],
+          "support": { "tickets": [] }
+        }
+      ]
+    },
+    {
+      "customerId": "cus_1002",
+      "profile": {
+        "name": { "first": "Jordan", "last": "Kim" },
+        "emails": ["jordan.kim@example.com"],
+        "phone": null,
+        "tags": ["first_time"]
+      },
+      "addresses": [
+        {
+          "addressId": "addr_3",
+          "type": "shipping",
+          "line1": "500 Market St",
+          "city": "Philadelphia",
+          "region": "PA",
+          "postal": "19106",
+          "country": "US"
+        }
+      ],
+      "orders": [
+        {
+          "orderId": "ord_503",
+          "placedAt": "2026-02-21T13:11:02-05:00",
+          "status": "fulfilled",
+          "channel": "facebook",
+          "currency": "USD",
+          "lineItems": [
+            {
+              "sku": "NECK-MOONSTONE-RAW-14K-18",
+              "title": "Raw Moonstone Necklace",
+              "quantity": 1,
+              "unitPrice": 20900,
+              "discounts": [
+                { "code": "WELCOME15", "amount": 3135, "type": "percent" }
+              ],
+              "meta": { "collection": "Origins", "stone": "moonstone" }
+            }
+          ],
+          "shipping": {
+            "addressRef": "addr_3",
+            "method": "USPS Ground",
+            "cost": 600,
+            "tracking": {
+              "carrier": "USPS",
+              "trackingNumber": "9400111899561111111111",
+              "events": [
+                { "ts": "2026-02-21T17:10:00-05:00", "status": "label_created", "location": "Philadelphia, PA" },
+                { "ts": "2026-02-22T10:05:00-05:00", "status": "in_transit", "location": "Wilmington, DE" }
+              ]
+            }
+          },
+          "payments": [
+            {
+              "provider": "paypal",
+              "paymentId": "pay_ccc",
+              "capturedAt": "2026-02-21T13:11:44-05:00",
+              "amount": 18365,
+              "fees": { "processorFee": 610, "platformFee": 160 },
+              "method": { "type": "wallet", "brand": "paypal", "last4": null }
+            }
+          ],
+          "support": {
+            "tickets": [
+              {
+                "ticketId": "t_9002",
+                "createdAt": "2026-02-22T18:40:00-05:00",
+                "category": "product",
+                "priority": "low",
+                "messages": [
+                  { "by": "customer", "ts": "2026-02-22T18:40:00-05:00", "body": "How do I care for moonstone?" }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "catalog": {
+    "skus": {
+      "NECK-QUARTZ-RAW-14K-18": { "type": "necklace", "stone": "clear_quartz", "metal": "14k_gold" },
+      "NECK-LABRADORITE-RAW-14K-18": { "type": "necklace", "stone": "labradorite", "metal": "14k_gold" },
+      "NECK-MOONSTONE-RAW-14K-18": { "type": "necklace", "stone": "moonstone", "metal": "14k_gold" },
+      "CHAIN-14K-BOX-18": { "type": "chain", "metal": "14k_gold" }
+    }
+  }
+}
